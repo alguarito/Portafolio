@@ -1,13 +1,14 @@
 ---
 titulo: No rendir la mirada: cómo usar la inteligencia artificial en el aula sin que piense por los estudiantes
 titulo_seo: IA en el aula: andamio, no muleta. Cómo usarla con criterio
-fecha: 2026-10-01
+fecha: 2026-12-03
 bajada: La misma inteligencia artificial puede instalar capacidad o instalar dependencia. Lo que decide no es la herramienta, sino cómo se usa. El Tomo IV de la Colección MILC propone tres hábitos para usarla con criterio, autoría y cuidado.
 descripcion: Cuándo la IA ayuda a aprender y cuándo lo impide, qué dice la evidencia y tres hábitos para usarla en el aula: declarar, verificar y ser autor.
 palabras_clave: inteligencia artificial en el aula, IA en educación, deuda cognitiva, uso ético de la IA, política de IA escolar, alfabetización en IA, escritura inversa, Colección MILC
 servicio: formacion-docente-ia
+imagen: _articulos/img/ia-en-el-aula-andamio-no-muleta.jpg
+imagen_alt: Pintura al óleo de unas manos que arman, sobre una mesa de madera, un control de videojuego con una placa micro:bit, botones de colores y una palanca
 caso: /casos.html#escritura-inversa | Escritura Inversa: 82 libros escritos con IA
-borrador: si
 libro_titulo: No Rendir la Mirada
 libro_subtitulo: Inteligencia artificial, datos y soberanía tecnológica: usar la herramienta con criterio, autoría y cuidado, sin rendir la mirada
 libro_serie: Colección MILC, Tomo IV
@@ -28,7 +29,7 @@ El libro propone una imagen para distinguir los dos usos de la inteligencia arti
 
 La IA es andamio cuando apoya el esfuerzo del estudiante y después se aparta, dejando instalada una capacidad. Es muleta cuando reemplaza el esfuerzo, y entonces produce lo que el libro llama **deuda cognitiva**: la ilusión de una destreza que, apenas se retira la máquina, se descubre inexistente.
 
-La evidencia más cuidadosa apunta en esa dirección. En un ensayo controlado con cerca de mil estudiantes de secundaria, Bastani y colaboradores (2025) encontraron dos historias opuestas. Quienes usaron una IA que les resolvía los problemas mejoraron mientras la tenían a mano, pero al retirarla cayeron por debajo de quienes nunca la habían usado. Quienes usaron la misma IA configurada como tutor, que orientaba sin dar la respuesta, no sufrieron esa caída. Las cifras exactas de un solo experimento conviene tomarlas con reserva, pero la lección es sólida: **la misma herramienta puede instalar capacidad o instalar dependencia, según sostenga el esfuerzo del estudiante o lo suplante.**
+La evidencia invita a distinguir entre el desempeño con ayuda y el aprendizaje que se sostiene después. En un ensayo de matemáticas con cerca de mil estudiantes de secundaria de Turquía, Bastani y colaboradores (2025) encontraron que quienes usaron una IA sin restricciones, que les resolvía los problemas, mejoraron mientras la tenían a mano, pero en la evaluación sin ayuda rindieron por debajo de quienes nunca la habían usado. Quienes usaron la misma IA configurada como tutor, que orientaba sin dar la respuesta, no sufrieron esa caída, aunque tampoco mostraron una ventaja significativa frente al grupo que no la usó. Un solo experimento no cierra la discusión, pero deja una lección: **la misma herramienta puede sostener el esfuerzo del estudiante o suplantarlo, y solo en el primer caso queda algo cuando se retira.**
 
 Esto no es un alegato contra la máquina. Es un llamado a usarla de otra manera.
 
@@ -56,7 +57,7 @@ En el semillero, los estudiantes usan NotebookLM no para que les redacte, sino p
 
 ### 3. Ser autor
 
-El filósofo Luciano Floridi llama *inforg* al ser humano que vive inmerso en la información. El libro propone formar un **inforg resiliente**: el que usa las herramientas sin ceder su centro. Se reconoce por tres capacidades: puede **explicar** lo que hizo, puede **decidir y defender** sus decisiones en lugar de solo obedecer a la máquina, y puede **responder** por el resultado, incluidos sus límites.
+El filósofo Luciano Floridi llama *inforg* al ser humano que vive inmerso en la información. El libro propone formar un **Inforg Resiliente**: el que usa las herramientas sin ceder su centro. Se reconoce por tres capacidades: puede **explicar** lo que hizo, puede **decidir y defender** sus decisiones en lugar de solo obedecer a la máquina, y puede **responder** por el resultado, incluidos sus límites.
 
 ## De la convicción de un maestro a la norma de un colegio
 
@@ -77,6 +78,6 @@ Formar ese criterio no exige tecnología costosa. Exige que alguien, en el aula,
 ## Fuentes
 
 - Cardenas Orozco, A. (2026). [No Rendir la Mirada. Colección MILC, Tomo IV](https://doi.org/10.5281/zenodo.21517630). Sor María Juliana Ediciones.
-- Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö. y Mariman, R. (2025). [Generative AI without guardrails can harm learning: Evidence from high school mathematics](https://doi.org/10.1073/pnas.2422633122). *Proceedings of the National Academy of Sciences*, 122(26).
+- Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö. y Mariman, R. (2025). [Generative AI without guardrails can harm learning: Evidence from high school mathematics](https://doi.org/10.1073/pnas.2422633122). *Proceedings of the National Academy of Sciences*, 122(26), e2422633122.
 - Floridi, L. (2014). *The Fourth Revolution: How the Infosphere Is Reshaping Human Reality*. Oxford University Press.
 - Miao, F. y Holmes, W. (2023). [Guidance for generative AI in education and research](https://doi.org/10.54675/EWZM9535). UNESCO.

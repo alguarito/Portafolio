@@ -116,8 +116,16 @@
   <!-- articulos:inicio -->
   <url>
     <loc>https://alvarocardenasorozco.com/articulos/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alvarocardenasorozco.com/articulos/ia-en-el-aula-andamio-no-muleta.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <image:image>
+      <image:loc>https://alvarocardenasorozco.com/assets/articulos/ia-en-el-aula-andamio-no-muleta.jpg</image:loc>
+    </image:image>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://alvarocardenasorozco.com/articulos/ajuste-fiscal-colombia-quien-paga.html</loc>
