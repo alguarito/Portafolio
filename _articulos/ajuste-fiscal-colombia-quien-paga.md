@@ -1,10 +1,10 @@
 ---
 titulo: Colombia necesita un ajuste fiscal. La pregunta es quién lo paga
-titulo_seo: Ley de Rescate Económico: ¿quién paga el ajuste fiscal?
+titulo_seo: Ley de ajuste fiscal en Colombia: qué propone y quién paga
 fecha: 2026-11-03
 bajada: Las cifras muestran que Colombia necesita corregir sus finanzas públicas. Pero reconocer la necesidad del ajuste no obliga a aceptar todas las medidas propuestas: el verdadero debate empieza cuando hay que decidir cómo se reparten sus costos.
-descripcion: Déficit, deuda, IVA, renta y EfectIVA: qué propone la Ley de Rescate Económico, qué dicen las cifras oficiales y quién pagaría el ajuste fiscal.
-palabras_clave: Ley de Rescate Económico, ajuste fiscal Colombia, reforma tributaria 2026, EfectIVA devolución del IVA, déficit fiscal 2027, deuda pública Colombia, Presupuesto General de la Nación 2027
+descripcion: Qué es el ajuste fiscal que propone la Ley de Rescate Económico (proyecto de Ley 477 de 2026), qué dicen las cifras oficiales y quién pagaría sus costos.
+palabras_clave: Ley de Rescate Económico, ley de ajuste fiscal, qué es el ajuste fiscal, ajuste fiscal Colombia, reforma tributaria 2026, EfectIVA devolución del IVA, déficit fiscal 2027, deuda pública Colombia, Presupuesto General de la Nación 2027
 facebook: https://www.facebook.com/share/p/1CAoHRrbyT/
 servicio: conferencias
 imagen: _articulos/img/ajuste-fiscal-colombia-quien-paga.jpg
