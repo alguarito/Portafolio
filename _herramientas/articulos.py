@@ -7,7 +7,8 @@ Markdown sencillo. Las carpetas que empiezan por «_» no se publican.
 Genera:
   articulos/index.html          listado
   articulos/<slug>.html         cada artículo
-  assets/articulos/<slug>.jpg   imagen (1600 px) y <slug>-og.jpg (1200×630)
+  assets/articulos/<slug>.jpg   imagen (1600 px), <slug>.webp (la que muestran las páginas)
+                                y <slug>-og.jpg (1200×630)
   feed.xml                      RSS
 y actualiza, entre marcadores, sitemap.xml, llms.txt, la portada y el menú.
 
@@ -168,7 +169,7 @@ def imagen(a):
     """Prepara la imagen del artículo con sips (macOS)."""
     src = a.get('imagen')
     if not src:
-        a['img'] = a['og'] = None
+        a['img'] = a['og'] = a['img_web'] = None
         return
     src = src if os.path.isabs(src) else p(src)
     if not os.path.exists(src):
@@ -190,9 +191,27 @@ def imagen(a):
             run(['sips', '--resampleWidth', '1200', dst, '--out', tmp])
         run(['sips', '-c', '630', '1200', '-s', 'formatOptions', '72', tmp, '--out', og])
         os.remove(tmp)
+    # WebP para mostrar en las páginas (más liviana); la JPG queda para buscadores y redes.
+    web = p('assets', 'articulos', a['slug'] + '.webp')
+    if not os.path.exists(web) or os.path.getmtime(dst) > os.path.getmtime(web):
+        run(['cwebp', '-quiet', '-q', '78', '-metadata', 'none', dst, '-o', web])
     a['img'] = f'/assets/articulos/{a["slug"]}.jpg'
+    a['img_web'] = f'/assets/articulos/{a["slug"]}.webp'
     a['og'] = f'/assets/articulos/{a["slug"]}-og.jpg'
     a['img_w'], a['img_h'] = dims(dst)
+
+
+def web(src):
+    """Ruta WebP de una imagen JPG del sitio; la crea si falta o si la JPG es más nueva."""
+    if not re.search(r'\.jpe?g$', src, re.I):
+        return src
+    jpg = p(src.lstrip('/'))
+    if not os.path.exists(jpg):
+        return src
+    dst = re.sub(r'\.jpe?g$', '.webp', jpg, flags=re.I)
+    if not os.path.exists(dst) or os.path.getmtime(jpg) > os.path.getmtime(dst):
+        run(['cwebp', '-quiet', '-q', '78', '-metadata', 'none', jpg, '-o', dst])
+    return re.sub(r'\.jpe?g$', '.webp', src, flags=re.I)
 
 
 def run(cmd):
@@ -314,7 +333,7 @@ def pagina_articulo(a, nav, tail, otros):
                 f'<span>{esc(a.get("libro_serie", ""))}{" · " if a.get("libro_serie") else ""}Leer gratis en Zenodo →</span></a>\n')
     out += '</header>\n'
     if a['img']:
-        out += (f'<figure class="ar-fig"><img src="{a["img"]}" alt="{esc(a.get("imagen_alt") or a["titulo"])}" '
+        out += (f'<figure class="ar-fig"><img src="{a["img_web"]}" alt="{esc(a.get("imagen_alt") or a["titulo"])}" '
                 f'width="{a["img_w"]}" height="{a["img_h"]}" fetchpriority="high"></figure>\n')
     out += '<div class="ar-layout">\n'
     if len(a['heads']) >= 3:
@@ -324,7 +343,7 @@ def pagina_articulo(a, nav, tail, otros):
     if a.get('libro_url'):
         revista = a.get('libro_tipo', '').lower() == 'revista'
         obra = 'la revista' if revista else 'el libro'
-        port = (f'<img src="{a["libro_portada"]}" alt="Portada {"de la revista" if revista else "del libro"} {esc(a["libro_titulo"])}" width="637" height="900" loading="lazy">'
+        port = (f'<img src="{web(a["libro_portada"])}" alt="Portada {"de la revista" if revista else "del libro"} {esc(a["libro_titulo"])}" width="637" height="900" loading="lazy">'
                 if a.get('libro_portada') else '')
         coleccion = a.get('libro_coleccion') or 'https://zenodo.org/communities/coleccion-milc/records'
         out += (f'<aside class="ar-book">{port}<div><span class="mono">{obra[0].upper() + obra[1:]}</span>'
@@ -351,7 +370,7 @@ def pagina_articulo(a, nav, tail, otros):
                 f'<a class="btn btn-line" href="{FB_PAGE}" target="_blank" rel="noopener">Seguir la página</a></div></section>\n')
     # Autor y servicio
     serv = a.get('servicio')
-    out += ('<aside class="ar-author"><img src="/assets/alvaro-cardenas-orozco.jpg" alt="Alvaro Cardenas Orozco" width="96" height="96" loading="lazy">'
+    out += ('<aside class="ar-author"><img src="/assets/alvaro-cardenas-orozco.webp" alt="Alvaro Cardenas Orozco" width="96" height="96" loading="lazy">'
             '<div><strong>Dr. Alvaro Cardenas Orozco</strong><p>Ingeniero de sistemas, doctor en Ciencias de la Educación y autor de la Colección MILC. '
             'Docente de posgrado en la Universidad Tecnológica de Pereira e integrante de su grupo de investigación Robótica Aplicada.</p>'
             + (f'<a class="link-strong" href="/{serv}.html">{esc(SERVICIOS[serv])}: ver el servicio →</a>' if serv else
@@ -366,7 +385,7 @@ def pagina_articulo(a, nav, tail, otros):
 
 
 def tarjeta(a, cls='ar-card'):
-    img = (f'<span class="ar-card-img"><img src="{a["img"]}" alt="" loading="lazy"></span>' if a['img'] else '')
+    img = (f'<span class="ar-card-img"><img src="{a["img_web"]}" alt="" loading="lazy"></span>' if a['img'] else '')
     tag = f'<span class="mono muted">{esc(SERVICIOS[a["servicio"]])}</span>' if a.get('servicio') else ''
     return (f'<a class="{cls} reveal" href="/articulos/{a["slug"]}.html">{img}<span class="ar-card-body">{tag}'
             f'<span class="ar-card-t">{inline(a["titulo"])}</span><span class="ar-card-d">{esc(a["descripcion"])}</span>'
