@@ -39,7 +39,7 @@ Hay una decisión editorial del primer número que vale la pena explicar: los te
 1. **Impulsa la producción académica de toda la comunidad.** Estudiantes, docentes y directivos tienen dónde poner por escrito lo que hacen. Una experiencia de aula que no se escribe se pierde cuando termina el año; una que se publica queda para el siguiente docente.
 2. **Difunde el conocimiento que ya existe en la escuela.** Los proyectos de los semilleros, las salidas de campo, los hallazgos de una clase: casi todo lo valioso de una institución ocurre sin que las familias ni la ciudad se enteren. La revista lo saca del salón.
 3. **Le da visibilidad a la investigación.** Un proyecto publicado se puede mostrar en una convocatoria, en una feria o ante un aliado. El propio número 1 lo demuestra: allí quedó documentada la propuesta RotVolutionSTEM del Club de Rotarios de Cartago Pedro Morales Pino, que encontró en la revista una vitrina ante toda la comunidad.
-4. **Forma la capacidad de escribir.** Escribir para una revista obliga a ordenar una idea, sostenerla con datos y revisarla. Es el mismo músculo que pide una tesis, un informe o un artículo, entrenado desde el colegio.
+4. **Forma la capacidad de escribir.** Escribir para una revista obliga a ordenar una idea, sostenerla con datos y revisarla. Es el mismo músculo que pide [una tesis](/asesoria-de-tesis.html), un informe o un artículo, entrenado desde el colegio.
 5. **Enseña a publicar de verdad.** Con un DOI, el texto de un estudiante se puede citar, aparece en buscadores académicos y entra en su hoja de vida. Para un docente, es producción intelectual verificable.
 
 ## Del primer número al segundo
