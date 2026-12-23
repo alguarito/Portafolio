@@ -116,8 +116,16 @@
   <!-- articulos:inicio -->
   <url>
     <loc>https://alvarocardenasorozco.com/articulos/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://alvarocardenasorozco.com/articulos/atlas-ti-claude-mcp-investigacion-cualitativa.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <image:image>
+      <image:loc>https://alvarocardenasorozco.com/assets/articulos/atlas-ti-claude-mcp-investigacion-cualitativa.jpg</image:loc>
+    </image:image>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://alvarocardenasorozco.com/articulos/ia-en-el-aula-andamio-no-muleta.html</loc>

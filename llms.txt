@@ -48,6 +48,7 @@ Docente de posgrado en la Universidad Tecnológica de Pereira desde 2018 e integ
 <!-- articulos:inicio -->
 ## Artículos
 
+- [ATLAS.ti y Claude por MCP: qué es, para qué sirve y cómo usarlo](https://alvarocardenasorozco.com/articulos/atlas-ti-claude-mcp-investigacion-cualitativa.html): Qué es el MCP de ATLAS.ti, cómo conectarlo con Claude, para qué sirve en la investigación cualitativa, cuándo conviene y qué cuidados exige.
 - [IA en el aula: andamio, no muleta. Cómo usarla con criterio](https://alvarocardenasorozco.com/articulos/ia-en-el-aula-andamio-no-muleta.html): Cuándo la IA ayuda a aprender y cuándo lo impide, qué dice la evidencia y tres hábitos para usarla en el aula: declarar, verificar y ser autor.
 - [Ley de ajuste fiscal en Colombia: qué propone y quién paga](https://alvarocardenasorozco.com/articulos/ajuste-fiscal-colombia-quien-paga.html): Qué es el ajuste fiscal que propone la Ley de Rescate Económico (proyecto de Ley 477 de 2026), qué dicen las cifras oficiales y quién pagaría sus costos.
 - [Presupuesto 2027 y educación en Colombia: ¿más inversión?](https://alvarocardenasorozco.com/articulos/presupuesto-educacion-2027.html): El presupuesto de Mineducación para 2027 crece, pero su inversión cae. Qué significa para la escuela pública, las universidades, los docentes y el PAE.
