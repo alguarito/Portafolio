@@ -55,6 +55,49 @@ document.addEventListener('DOMContentLoaded', () => {
             .catch(() => {});
     });
 
+    // ===== MENÚ «RECURSOS» DE CADA LIBRO =====
+    // Se cierra al elegir una opción, al tocar fuera, al abrir otro o con Escape.
+    const menus = document.querySelectorAll('.rx-menu');
+    if (menus.length) {
+        document.addEventListener('click', (e) => menus.forEach(m => {
+            if (m.open && (!m.contains(e.target) || e.target.closest('.rx-menu a'))) m.open = false;
+        }));
+        document.addEventListener('keydown', (e) => {
+            if (e.key !== 'Escape') return;
+            menus.forEach(m => { if (m.open) { m.open = false; m.querySelector('summary').focus(); } });
+        });
+    }
+
+    // ===== VISTAS Y DESCARGAS DE ZENODO =====
+    // assets/metricas.json se actualiza cada lunes (_herramientas/metricas.py). Cada obra se muestra desde 100 descargas.
+    const METRICAS_MIN = 100;
+    const fichas = document.querySelectorAll('[data-metricas]');
+    if (fichas.length) {
+        const num = (n) => String(n).replace(/\B(?=(\d{3})+$)/g, '.');
+        const dia = (f) => new Date(f + 'T12:00:00').toLocaleDateString('es-CO', { day: 'numeric', month: 'long', year: 'numeric' });
+        const texto = (m) => `${num(m.vistas)} vistas · ${num(m.descargas)} descargas en Zenodo · actualizado el ${dia(m.fecha)}`;
+        fetch('assets/metricas.json', { cache: 'no-cache' })
+            .then(r => (r.ok ? r.json() : null))
+            .then(datos => {
+                if (!datos) return;
+                fichas.forEach(el => {
+                    const m = datos[el.dataset.metricas];
+                    if (m && m.descargas >= METRICAS_MIN) { el.textContent = texto(m); el.hidden = false; }
+                });
+                const total = document.querySelector('[data-metricas-total]');
+                const tomos = [...document.querySelectorAll('#milc [data-metricas]')].map(el => datos[el.dataset.metricas]);
+                if (total && tomos.length && tomos.every(Boolean)) {
+                    total.textContent = 'Toda la colección: ' + texto({
+                        vistas: tomos.reduce((s, m) => s + m.vistas, 0),
+                        descargas: tomos.reduce((s, m) => s + m.descargas, 0),
+                        fecha: tomos.map(m => m.fecha).sort()[0]
+                    });
+                    total.hidden = false;
+                }
+            })
+            .catch(() => {});
+    }
+
     // ===== APARICIÓN AL DESPLAZARSE =====
     const items = document.querySelectorAll('.reveal');
     if (!('IntersectionObserver' in window)) {
