@@ -6,6 +6,7 @@ bajada: Una conexión llamada MCP permite que un asistente como Claude trabaje d
 descripcion: Qué es el MCP de ATLAS.ti, cómo conectarlo con Claude, para qué sirve en la investigación cualitativa, cuándo conviene y qué cuidados exige.
 palabras_clave: ATLAS.ti MCP, ATLAS.ti con Claude, inteligencia artificial en investigación cualitativa, análisis cualitativo con IA, codificación cualitativa, Model Context Protocol, tesis cualitativa
 servicio: asesoria-de-tesis
+facebook: https://www.facebook.com/share/p/1CetjsdnQo/
 imagen: _articulos/img/atlas-ti-claude-mcp-investigacion-cualitativa.jpg
 imagen_alt: Pintura al óleo de una mujer que lee y subraya transcripciones junto a una ventana con montañas al atardecer; sobre la mesa hay notas de colores, fotografías, una grabadora y un cuaderno, y unos hilos de luz unen los papeles con un computador y una nube de datos
 ---
