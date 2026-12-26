@@ -6,6 +6,7 @@ bajada: La pregunta busca una cosa, el objetivo otra y la conclusión afirma una
 descripcion: Un skill gratuito y en español para Claude que ayuda a diseñar, auditar y entender la metodología de una tesis. Cómo instalarlo, usarlo y qué límites tiene.
 palabras_clave: skill de Claude para tesis, auditar metodología de tesis, matriz de consistencia, metodología de la investigación con IA, revisar tesis con inteligencia artificial, tamaño de muestra, Hernández-Sampieri
 servicio: asesoria-de-tesis
+facebook: https://www.facebook.com/Profe.AlvaroCardenas2021/posts/pfbid0vWE41R6VsSikMTx4aTZQxyJaBmvUrWM8Dyyd9LPtCK3d6Nt8Bq5bSfus3hJEie2el
 imagen: _articulos/img/skill-claude-auditar-metodologia-tesis.jpg
 imagen_alt: Pintura al óleo de un hombre con una lupa y una mujer pensativa que examinan un libro abierto; de sus páginas sale un puente de cuatro arcos con una pregunta, una diana, unos engranajes y un brote, y el arco de los engranajes está agrietado
 ---
